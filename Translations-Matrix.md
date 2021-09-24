@@ -1,46 +1,10 @@
-<div>
+# Translation matrix
 
-**<span dir=""># Translation matrix</span>**
-
-</div>
-
-<div>
-
-<span dir="">| System            | es | fr | pt-BR |</span>
-
-</div>
-<div>
-
-<span dir="">|-------------------|----|----|-------|</span>
-
-</div>
-<div>
-
-<span dir="">| Core              | X  | X  | X     |</span>
-
-</div>
-<div>
-
-<span dir="">| Path of Cthulhu   | X  |    |       |</span>
-
-</div>
-<div>
-
-<span dir="">| Nothing to Fear   |    |    |       |</span>
-
-</div>
-<div>
-
-<span dir="">| Nice Black Agents |    |    |       |</span>
-
-</div>
-<div>
-
-<span dir="">| Pallid Stars      |    |    |       |</span>
-
-</div>
-<div>
-
-<span dir="">| SRD Weapons       |    |    |       |</span>
-
-</div>
+| System            | es | fr | pt-BR |
+|-------------------|----|----|-------|
+| Core              | X  | X  | X     |
+| Path of Cthulhu   | X  |    |       |
+| Nothing to Fear   |    |    |       |
+| Nice Black Agents |    |    |       |
+| Pallid Stars      |    |    |       |
+| SRD Weapons       |    |    |       |
