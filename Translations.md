@@ -13,7 +13,7 @@
 
 First of all THANK YOU! I love seeing INVESTIGATOR being made accessible to more communities.
 
-## Core system translations
+### Core system translations
 
 1. First of all, grab a copy of the [English translations][en.json]. These should always be the most complete.
 2. Rename it to replace `en` with the appropriate IETF language tag. Here's [a list of the most commonly used tags](https://gist.github.com/traysr/2001377).
@@ -22,7 +22,7 @@ First of all THANK YOU! I love seeing INVESTIGATOR being made accessible to more
     * send it to me (I'm @n3dst4 on GitLab, Discord, and Twitter)
     * or if you're technically inclined or just brave, try forking the repo and sending a Merge Request on GitLab
 
-## Compendium translations
+### Compendium translations
 
 We use [Babele][babele] to translate the compendiums. Any contribution is gratefully accepted - please don't feel that you have to translate *every* compendium.
 
