@@ -16,7 +16,7 @@ First of all THANK YOU! I love seeing INVESTIGATOR being made accessible to more
 ### Core system translations
 
 1. First of all, grab a copy of the [English translations][en.json]. These should always be the most complete.
-2. Rename it to replace `en` with the appropriate IETF language tag. Here's [a list of the most commonly used tags](https://gist.github.com/traysr/2001377).
+2. Rename it to replace `en` with the appropriate IETF language tag. Here's [a list of the most commonly used tags](https://gist.github.com/traysr/2001377) and [here's another list](http://www.i18nguy.com/unicode/language-identifiers.html).
 3. Go through and replace the English strings. Be careful to preserve any `{PlaceHolders}` - they will get inserted by the translation system.
 4. Either 
     * send it to me (I'm @n3dst4 on GitLab, Discord, and Twitter)
