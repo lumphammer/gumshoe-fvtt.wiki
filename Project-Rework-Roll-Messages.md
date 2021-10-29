@@ -35,7 +35,7 @@ Also it breaks Louder Whispers, which is probably fixable but indicates that som
 
 We *could* use the template and just replace out the "content" value, which comes from the `Roll` object.
 
-So `Roll` has a `render` method which returns... string HTML 🤬! Seriously Atro, your damn naming leaves a lot to be desired.
+So `Roll` has a `render` method which returns... string HTML 🤬! ~~Seriously Atro, your damn naming leaves a lot to be desired.~~ 👈 typed in anger - who knows what forces were at play when it was decied that one render should return jQuery, and another should return string.
 
 But still it feels a lot better to be adapting Roll rather than the entire ChatMessage class.
 
