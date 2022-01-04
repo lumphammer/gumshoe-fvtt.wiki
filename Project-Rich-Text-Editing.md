@@ -1,6 +1,3 @@
-# Project Richy Rich T
-
-
 ### 2021-11-15
 
 Thinking about what we want to support - I'd like to have Markdown; most folks will want Rich Text; we need plain text for backwards compat.
