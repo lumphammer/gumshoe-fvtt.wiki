@@ -1,0 +1,1 @@
+**One day (hopefully not too long) we will have a way for users to just chuck some JSON into their data folder and have it be interpreted as a theme.** For now what we have is an API, which can be addressed by module authors to create new themes.
