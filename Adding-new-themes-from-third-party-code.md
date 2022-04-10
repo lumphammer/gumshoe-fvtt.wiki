@@ -1,5 +1,4 @@
-**One day (hopefully not too long) we will have a way for users to just chuck some JSON into their data folder and have it be interpreted as a theme.** For now what we have is an API, which can be addressed by module authors to create new themes.
-
+This page is about adding new themes from Foundry modules, and is intended for module authors. If you want to just chuck some JSON in a folder, see [Adding new themes from local data](Adding-new-themes-from-local-data).
 
 ## The basic idea
 
