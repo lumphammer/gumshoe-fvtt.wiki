@@ -1,0 +1,1 @@
+You can now inject new sheet themes into your INVESTIGATOR game by putting some JSON (or YAML) files in in your Foundry data folder!
