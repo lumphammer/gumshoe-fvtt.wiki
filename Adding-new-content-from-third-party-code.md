@@ -4,6 +4,13 @@ INVESTIGATOR is written to be extended by Foundry modules. There are three main 
 * "Trade dress" themes. INVESTIGATOR comes with a bunch of cool themes, but they are visually distinct from the graphic design of any published character sheet.
 * Presets. These are short snippets of configuration tying together compendium packs, themes, and optional GUMSHOE-related settings. Using a preset sets up the game for a particular GUMSHOE variant on one click.
 
+## Compendiums
+
+[Compendium packs](https://foundryvtt.com/article/compendium/) are how Foundry organises library of reusable stuff. The core INVESTIGATOR system ships with some ability conmpendiums for various GUMSHOE-soundalike games, but we are limited only including abilities which appear in the GUMSHOE SRD.
+
+You can create a compendium pack in Foundry and include it in your add-on module. Make sure to list it under `packs` in your manifest (`module.json`).
+
+
 ## Themes
 
 *If you want to just chuck some JSON in a folder, see [Adding new themes from local data](Adding-new-themes-from-local-data).*
@@ -15,7 +22,7 @@ INVESTIGATOR is written to be extended by Foundry modules. There are three main 
   * If you're using TypeScript, you can use the type definitions from [@lumphammer/investigator-fvtt-types][investigator-fvtt-types].
 * Your module then calls
 
-    ```
+    ```js
     CONFIG.Investigator?.installTheme("name-of-theme-goes-here", themeSeed);
     ```
 
@@ -35,6 +42,34 @@ I'll also link the actual [code of the example legal notebook theme][notebook-co
 ### Example project
 
 For an example project that use the API to inject a new theme into INVESTIGATOR at runtime, see [Legal Notebook Theme][legal-notebook-theme]. It's not meant to be pretty, but it contains "one of everything" to produce a theme module.
+
+
+## Presets
+
+A "preset" is INVESTIGATOR's term of a snippet of configuration which can be used to set the GAME up for a particular GUMSHOE variant.
+
+For example, here's the preset for "Path of Cthulhu":
+
+```js
+export const pathOfCthulhuPreset: PresetV1 = {
+  schemaVersion: "v1",
+  displayName: "Path of Cthulhu",
+  defaultTheme: "tealTheme",
+  investigativeAbilityCategories: ["Academic", "Interpersonal", "Technical"],
+  generalAbilityCategories: ["General"],
+  combatAbilities: ["Scuffling", "Weapons", "Firearms", "Athletics"],
+  occupationLabel: "Occupation",
+  shortNotes: ["Drive"],
+  longNotes: ["Notes, Contacts etc.", "Occupational Benefits", "Pillars of Sanity", "Sources of Stability"],
+  newPCPacks: [`${systemName}.${packNames.pathOfCthulhuAbilities}`],
+  newNPCPacks: [`${systemName}.${npcPackName}`],
+  useBoost: false,
+  useMwStyleAbilities: false,
+  mwUseAlternativeItemTypes: false,
+};
+```
+
+The elements of this should speak for themselves, but for reference, I recommend looking at the Typescript type: https://gitlab.com/n3dst4/investigator-fvtt-types/-/blob/main/index.d.ts
 
 
 
