@@ -1,0 +1,80 @@
+This project is "code complete" from my point of view, pending whatever changes the IP owners want or Foundry publication requires.
+
+- [x] Pluggable themes
+- [x] Pluggable presets
+- [x] ~~Rework combat abilities~~
+- [x] Start code project
+- [x] New theme
+  - [x] Theme schema V2?
+- [x] New compendium
+- [x] Starting abilities
+- [x] Allegiances - do we need anything special?
+- [x] Trackers
+- [x] New setting/preset value for what a blank occupation means
+- [x] New setting for whether to show "empty" investigative categories
+- [x] New preset for SotS
+- [x] settings refactor
+  - [x] do everything through a factory
+  - [x] run through and check all keys
+  - [x] check NPC packs updated hook
+  - [x] make genericOccupation compulsory and use the default from trail
+  - [x] refactor settings sheet
+    - [x] confirm all preset/settings overlap
+    - [x] check how preset gets set
+- [x] NPC Layout is boned with SotS theme
+  - it should scroll the whole left unit as a piece
+- [x] Grit, Armor, Health Threshold and Morale Threshold
+  - [x] Totally rework stats
+    - [x] template.json
+    - [x] types
+    - [x] PC Sheet
+    - [x] NPC Sheet
+    - [x] New setting
+      - [x] Register
+      - [x] Settings Sheet
+      - [x] Add to Presets
+  - [x] deprecate hitThreshold, armor, stealth, stabilityLoss
+  - [x] use settings stats and read from stats.whatever
+  - [x] migration - read hitThreshold, armor, stealth, stabilityLoss and copy into stats.whatever
+- [x] Talents (general ability, 8 ranks unlocks a talent)
+  - [x] template.json
+  - [x] type
+  - [x] ability settings UI
+  - [x] show badge on ability main page
+  - [x] show badge on character sheet
+  - [x] Update compendium packs
+- [x] Tweak edit page layout, put +/- buttons back on
+- [x] Fix layout of ability config (it should scroll)
+- [x] NPCs have static bonuses to Warfare, Sway or Sorcery
+  - [x] Also (separate) damage bonuses to same
+- [x] NPC ability pack featuring Malus (and only Malus) add it
+- [x] Refreshes on abilities?
+- [x] Make sure all shared types are fully documented
+- [x] NPC sheet new layout
+- [x] Consider putting +/- back on NPC sheet
+- [x] UNLINK TYPES
+- [x] README
+- [x] demo server
+- [x] Popcorn initiative
+  - [x] Check out lancer initiative
+  - [x] Re-implement CombatTracker in react
+  - [x] Create a better GUMSHOE tracker based on above
+    - [x] Break out components
+    - [x] less data-foo="bar", more values and callbacks
+    - [x] cool new dropdown
+    - [x] sort out alignment
+  - [x] Create a popcorn tracker
+    - [x] Endless fucking refactoring
+    - [x] Still do it wrong
+    - [x] Decide to fix it later
+    - [x] Make "next turn" prettier. Move back to bottom??
+    - [x] Sorting goes weird between turns
+    - [x] Test with multiple users/sort out perms etc.
+    - [x] "Add a turn" menu option
+    - [x] "Max turns" config on actors
+    - [x] Animated list position
+- [ ] Refresh Tokens (pc 155)?
+- [x] Switch off the brag box on certain themes? Or move it to Settings?
+- [ ] forpenpaluse on Discord
+- [ ] martin cookson on twitter
+
