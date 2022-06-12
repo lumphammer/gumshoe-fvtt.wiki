@@ -13,3 +13,29 @@ We are using Transifex, an online translation management tool.
 ## If you'd rather work by editing JSON
 
 Feel free to jump into the source code and find the translation JSONs in [`src/lang`](https://gitlab.com/n3dst4/investigator-fvtt/-/tree/master/src/lang)! Send me a pull request when you're done.
+
+## Notes re `tx pull` options
+
+The command to pull translations has gone through a few iterations and never quite seems right, so I'm going to start keeping notes here about decisions made.
+
+Originally we had it as
+
+```
+tx pull --all --mode onlytranslatedtx pull --all
+```
+
+Then, sadly without documenting my reasoning I changed it to
+
+```
+tx pull
+```
+
+The problem with this is that I doesn't pull newly-added files, only new translations within the existing ones.
+
+I have put it back on 
+
+```
+tx pull --all
+```
+
+For now... we will see.
