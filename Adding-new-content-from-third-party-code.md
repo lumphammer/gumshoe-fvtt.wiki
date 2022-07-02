@@ -46,7 +46,7 @@ For an example project that use the API to inject a new theme into INVESTIGATOR 
 
 ## Presets
 
-A "preset" is INVESTIGATOR's term of a snippet of configuration which can be used to set the GAME up for a particular GUMSHOE variant.
+A "preset" is INVESTIGATOR's term for a snippet of configuration which can set the system up for a particular GUMSHOE variant.
 
 For example, here's the preset for "Path of Cthulhu":
 
