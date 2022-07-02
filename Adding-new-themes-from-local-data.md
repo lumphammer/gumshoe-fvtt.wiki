@@ -3,7 +3,7 @@ You can inject new sheet themes into your INVESTIGATOR game by putting some JSON
 * Writing JSON
 * Editing files in their Foundry server's Data folder.
 
-If you're after instructions on adding new themes from third-party module code, see [Adding new themes from third-party code](Adding-new-themes-from-third-party-code).
+If you're after instructions on adding new themes from third-party module code, see [Adding new themes from third-party code](Adding-new-content-from-third-party-code).
 
 **Feedback welcome!** Let me know how well the authoring experience goes for you, what works, what doesn't. You can [email][email] me, [DM me on Twitter][twitter], or [raise a ticket right][issues] here on GitLab. 
 
