@@ -22,7 +22,7 @@ If you're after instructions on adding new themes from third-party module code, 
     ```
 
 4. Reload Foundry in your browser.
-5. Go to INVESTIGATOR Settings
+5. Go to INVESTIGATOR Settings.
 6. Ta da! Your new theme will be listed as one of the options. Yes, it's going to look fugly right now. We'll deal with that next.
 
 
@@ -69,6 +69,16 @@ Here's the entire "Teal of Cthulhu" theme expressed as JSON. You can start from 
   }
 }
 ```
+
+## Permissions and normal users
+
+Custom local themes will only work for normal users if you give them permission to "Use File Browser".
+
+To do this:
+
+1. Go to **Settings** -> **User Management**.
+2. Then either
+3. turn your
 
 ## Using a different folder
 
