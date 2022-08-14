@@ -70,15 +70,18 @@ Here's the entire "Teal of Cthulhu" theme expressed as JSON. You can start from 
 }
 ```
 
-## Permissions and normal users
+## Permissions and normal players
 
 Custom local themes will only work for normal users if you give them permission to "Use File Browser".
 
 To do this:
 
 1. Go to **Settings** -> **User Management**.
-2. Then either
-3. turn your
+2. Then either:
+   * Turn your **"Players"** into **"Trusted Players"**, or
+   * **Configure Permissions** -> select **"Use file browser"** in the **"Player"** column, and then click **"Save Configuration"**.
+
+> **Please note that giving your players this permission means they will be able to browse your foundry data folder. If you are not comfortable giving your players this privilege, please stick to the built-in themes.**
 
 ## Using a different folder
 
