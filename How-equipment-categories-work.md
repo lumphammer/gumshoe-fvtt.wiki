@@ -67,26 +67,22 @@ Don't forget to "Save Changes"!
 
 ## Field and category IDs - how do they work?
 
-⚠️ **Warning:** *This section is advanced information, for people who want to get super deep into the system. If you're just getting started, you can ignore this.*
+⚠️ **Warning:** *This section is very deep into the weeds, for people who want to monkey with how categories work. If you're just setting up a game, you can ignore this.*
 
-Behind the scenes, each category and field has an ID. This is used to identify the category or field so that even if it gets renamed, it still works.
+Behind the scenes, every category and every field has an ID. This is used to identify the category or field so that even if it gets renamed, it still works.
 
 In some circumstances when you're setting up your game, you might find that you have a bunch of equipment which is supposed to be in a certain category, but it's show up as "uncategorized". This is probably because the original category was deleted and new one was created. In this situation, the best thing to do is to change the ID of the new category to match the old one.
 
-After that you may find that the 
+1. Open an item which is supposed to be in a category, but is showing up as "Uncategorized."
+2. Click the cog icon ⚙️ in the top right corner of the item's sheet.
+3. You can now see the Category ID. You can click the `copy` button to copy it to your clipboard.
+4. Open the **INVESTIGATOR System Settings** from the Game Settings sidebar.
+5. Go to the **Equipment** tab.
+6. Click the *...* button next to the category you want to fix.
+7. Choose "View/Change ID" from the dropdown menu.
+8. A popup will appear with the current ID. Delete it and paste in the one you copied. 
+9. Click OK.
 
-First, you need to find out what the ID of the old category or field was. To do this:
+Once you've done that, all the equipment which was previously using the old ID will magically be in the right category again.
 
-1. Open an item sheet which is supposed to be in that category.
-2. Hover over the word "Category" in the equipment sheet.
-3. The tooltip will say something like "Category ID: 1234567890. Click to copy to clipboard". 
-4. Click to copy it to your clipboard.
-
-Now update your new category to use the same ID:
-
-1. Open the **INVESTIGATOR System Settings** from the Game Settings sidebar.
-2. Go to the **Equipment** tab.
-3. Click the *...* button next to the category you want to delete.
-4. Click **Delete**.
-
-
+The same system can be used to rehabilitate fields - the equipment sheet will list and "orphaned" fields, and you can copy their ID. You can go into the settings and change the ID of the field to match the old one, and the equipment will magically be using the right field again.
