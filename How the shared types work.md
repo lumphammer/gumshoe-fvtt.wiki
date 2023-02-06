@@ -10,4 +10,7 @@ The goal is to allow addons to work for as long as possible, while acknowledging
 
 To accomplish this, we say that every theme and preset MUST contain a field saying what `schemaVersion` is uses. As of the time of writing, the only schema version is "v1".
 
-In future, we *might* publish a schema version "v2". This would be incompatible with v1 in some way. But any add-ons using v1 would continue to work, because INVESTIGATOR will see the "v1" and automatically apply a transformation to bring it up to v2.
+In future, we might publish a schema version "v2". This would be incompatible with v1 in some way. But any add-ons using v1 would continue to work, because INVESTIGATOR will see the "v1" and automatically apply a transformation to bring it up to v2.
+
+*It is key that INVESTIGATOR will always maintain an automated upgrade path between schema versions.*
+
