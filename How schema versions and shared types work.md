@@ -30,5 +30,7 @@ It stands to reason that if an automatic conversion is possible for a new compul
 
 We have not yet properly released the types, so there have been some breaking changes so far. This is only while we get the types ready for launch.
 
-Question: could we actually make *everything* in `V1` be optional? What would break?
+Going forwards, new schema versions should be used sparingly. Noone wants to deal with 50 fighting versions. That said, as long as there is always an incremental automated upgrade for each new version, it wouldn't actually be a huge issue.
+
+Question: could we actually make *everything* in `V1` be optional? What would break? Anything? The way we use these bad boys is we have a default set of values (actually the Path of Cthulhu preset and theme) which is typed as `Required<PresetV1>` and we merge the given preset into this to find the final value.
 
