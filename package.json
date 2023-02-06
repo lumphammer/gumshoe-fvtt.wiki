@@ -1,0 +1,22 @@
+{
+  "name": "investigator-fvtt.wiki",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "gollum": "gollum --ref main --port 4567 --css --emoji --h1-title --allow-uploads page",
+    "start": "npm run gollum"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@gitlab.com/n3dst4/investigator-fvtt.wiki.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://gitlab.com/n3dst4/investigator-fvtt.wiki/issues"
+  },
+  "homepage": "https://gitlab.com/n3dst4/investigator-fvtt.wiki#readme"
+}
