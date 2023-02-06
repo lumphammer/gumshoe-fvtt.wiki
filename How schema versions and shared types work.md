@@ -34,3 +34,4 @@ Going forwards, new schema versions should be used sparingly. Noone wants to dea
 
 Question: could we actually make *everything* in `V1` be optional? What would break? Anything? The way we use these bad boys is we have a default set of values (actually the Path of Cthulhu preset and theme) which is typed as `Required<PresetV1>` and we merge the given preset into this to find the final value.
 
+Addendum: `ThemeSeedV1` is already largely optional (because it's a "seed".) 
