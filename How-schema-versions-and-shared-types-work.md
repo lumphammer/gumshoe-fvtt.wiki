@@ -1,4 +1,4 @@
-asdasd## Why we have shared types
+## Why we have shared types
 
 INVESTIGATOR is written in [TypeScript](https://www.typescriptlang.org/), a statically typed superset of Javascript. The types that INVESTIGATOR uses for things like presets and themes are useful for people developing addons for INVESTIGATOR.
 
