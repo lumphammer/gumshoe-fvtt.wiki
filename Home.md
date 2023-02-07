@@ -10,4 +10,4 @@ For the essential documentation, **[see the main README](https://gitlab.com/n3ds
 * [Adding new features from 3rd party code](Adding-new-content-from-third-party-code)
 * [Adding new themes from local data](Adding-new-themes-from-local-data)
 * [How equipment categories work](How-equipment-categories-work)
-* [How schema versions and shared types work](How schema versions and shared types work.md)
+* [How schema versions and shared types work](How-schema-versions-and-shared-types-work)
