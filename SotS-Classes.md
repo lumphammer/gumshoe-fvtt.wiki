@@ -3,6 +3,8 @@
 ## Callouts
 
 * In world text callout
+  * Example: page ii
+  * These are different in the book, but I think if we just use the 240 treatment we’ll be fine for VTT. Both examples included here for reference
   * `aside.in-world-callout`
 
     ```html
@@ -12,11 +14,19 @@
     </aside>
     ```
 
-  * Example: page ii, pg 240
-  * These are different in the book, but I think if we just use the 240 treatment we’ll be fine for VTT. Both examples included here for reference
 * Quick Reference Callout
   * Example page 11
+
+    ```html
+    <aside class="in-world-callout">
+      In the Darkest Times, before Eversink even had a history, a Calamity
+      befell the world. The Calamity swept through
+    </aside>
+    ```
+
 * Designer Note callouts
+  * Example page 2
+  * Colored for each chapter
   * `aside.designer-notes-callout`
 
     ```html
@@ -27,8 +37,23 @@
     </aside>
     ```
 
-  * Example page 2
-  * Colored for each chapter
+* Formula Callout
+
+    ```html
+    <p class="formula">
+      <b>Base Damage</b> +
+      your <b>Damage Modifier</b> +
+      <b>Investigative Spends</b> (p. 51) +
+      <b>Critical Hits</b> (p.68) +
+      <b>Teamwork Attacks</b> (p. 69).
+    </p>
+    ```
+
+  * Example page 65
+
+
+
+
 * Player Advice and GM Advice colors as well
   * `aside.gm-advice`
   * `aside.player-advice`
@@ -122,20 +147,6 @@
     ```
 
     (This is the same as above)
-
-* Formula Callout
-
-    ```html
-    <p class="formula">
-      <b>Base Damage</b> +
-      your <b>Damage Modifier</b> +
-      <b>Investigative Spends</b> (p. 51) +
-      <b>Critical Hits</b> (p.68) +
-      <b>Teamwork Attacks</b> (p. 69).
-    </p>
-    ```
-
-  * Example page 65
 
 * Colored Text
   * Example Page 86
