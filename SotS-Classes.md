@@ -24,6 +24,43 @@
     </aside>
     ```
 
+* ### Faction callout
+  * Example pg 168
+
+    ```html
+    <aside class="callout callout--faction">
+      The Church of Denari includes the religious structure of the church, the
+      Church Militant that applies Denari’s will through force, and the
+      Inquisitors that deal with sorcery, demons, spirits and sin.
+    </aside>
+    ```
+
+* ### Plot Hook Callout
+  * Example pg 245
+
+    ```html
+    <aside class="callout callout--plot-hook">
+      <h3 class="callout__header">Designer Note: Creating House Rules</h3>
+      <ul class="bullet-list">
+        <li>If you want your campaign to stress the busy lifeblood...</li>
+        <li>When foreigners picture Eversink, it’s...</li>
+    </aside>
+    ```
+
+* ### Scene Summary Callout
+  * Example page 337
+
+    ```html
+      <div class="scene-summary">
+        <h3 class="header header--subsection">
+        <div class="scene-summary__body">
+          <div>Scene Type: INTRO</div>
+          <div>Lead-In: None</div>
+          <div>Lead-Out: Scene 2</div>
+        </div>
+      </div>
+    ```
+
 * ### Advice callouts
   * Designer notes
     * Example page 2
@@ -105,6 +142,14 @@
     <h5 class="header header--5">
     ```
 
+* Item/Monster Headers
+  * Example pg 134 (might not be needed since these will likely be links to compendium items)
+
+    ```html
+    <h4 class="header header--item">Badge of Office</h4>
+    ```
+
+
 ## Misc
 
 * Bullet list
@@ -169,56 +214,59 @@
     </div>
     ```
 
+## Tables
 
-* Tables
-  * Example page 19, page 20
-  * Colored by chapter
+* Example page 19, page 20
+* Colored by chapter
+* https://codepen.io/n3dst4/pen/dygdvvp
+
+  ```html
+  <div class="table table--2-column">
+    <div class="table__header"># of players</div>
+    <div class="table__header">Investigative build points</div>
+    <div class="table__cell">1</div>
+    <div class="table__cell">1</div>
+    <!-- etc -->
+  </div>
+  ```
+
+* With a title:
+
+  ```html
+  <div class="table table--4-column">
+    <div class="table__title">List of Investigative Abilities</div>
+    <div class="table__header">Ability Name</div>
+    <div class="table__header">Type</div>
+    <div class="table__header">Description</div>
+    <div class="table__header">Page Number</div>
+    <div class="table__cell">Charm</div>
+    <div class="table__cell">Social</div>
+    <div class="table__cell">People like you, or find you attractive</div>
+    <div class="table__cell">21</div>
+    <div class="table__cell">City’s Secrets</div>
+    <div class="table__cell">Profession/Thief</div>
+    <div class="table__cell">
+      You know the back streets and hidden truths of cities
+    </div>
+    <div class="table__cell">29</div>
+    <!-- etc -->
+  </div>
+  ```
+
+
+## Notes
+* Each chapter has it’s own color
+  * I will handle this in CSS - need to have a wrapper element for each chapter, something like
 
     ```html
-    <div class="table table--2-column">
-      <div class="table__header"># of players</div>
-      <div class="table__header">Investigative build points</div>
-      <div class="table__cell">1</div>
-      <div class="table__cell">1</div>
-      <!-- etc -->
-    </div>
+    <section class="chapter-1">
+      <!-- ... -->
+    </section>
     ```
 
-    ```html
-    <div class="table table--4-column">
-      <div class="table__title">List of Investigative Abilities</div>
-      <div class="table__header">Ability Name</div>
-      <div class="table__header">Type</div>
-      <div class="table__header">Description</div>
-      <div class="table__header">Page Number</div>
-      <div class="table__cell">Charm</div>
-      <div class="table__cell">Social</div>
-      <div class="table__cell">People like you, or find you attractive</div>
-      <div class="table__cell">21</div>
-      <div class="table__cell">City’s Secrets</div>
-      <div class="table__cell">Profession/Thief</div>
-      <div class="table__cell">
-        You know the back streets and hidden truths of cities
-      </div>
-      <div class="table__cell">29</div>
-      <!-- etc -->
-    </div>
-    ```
-
-
-
-
-* Item/Monster Headers
-  * Example pg 134 (might not be needed since these will likely be links to compendium items)
-* Faction Callouts
-  * Example pg 168
-* Plot Hook Callout
-  * Example pg 245
-* Scene Summary Callout
-  * Example page 337
-
-Each chapter has it’s own color
-Pregen example character on page 12
-Quickstart pregens starting page 45 (also art to mine)
-Need a plan for showing scene maps in Gumshoe – would love to have links to the specific journal entries/scenes
+* Pregen example character on page 12
+  * We will point to a compendium character sheet
+* Quickstart pregens starting page 45 (also art to mine)
+  * This just looks like `<i>` and `<b>` tags.
+* Need a plan for showing scene maps in Gumshoe – would love to have links to the specific journal entries/scenes
 
