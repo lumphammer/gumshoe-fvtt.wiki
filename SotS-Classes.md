@@ -2,42 +2,62 @@
 
 ## Callouts
 
-* In world text callout
+* ### Standard Callout
+  * Example page 11, 240
+  * Headers are just `h2` or `h3` as appropriate
+  * Text may be italicized - this should just be wrapped in `<i>...</i>` tags.
+
+    ```html
+    <aside class="callout">
+      In the Darkest Times, before Eversink even had a history, a Calamity
+      befell the world. The Calamity swept through
+    </aside>
+    ```
+
+* ### In-world text callout
   * Example: page ii
-  * These are different in the book, but I think if we just use the 240 treatment we’ll be fine for VTT. Both examples included here for reference
-  * `aside.in-world-callout`
 
     ```html
-    <aside class="in-world-callout">
+    <aside class="callout callout--in-world">
       In the Darkest Times, before Eversink even had a history, a Calamity
       befell the world. The Calamity swept through
     </aside>
     ```
 
-* Quick Reference Callout
-  * Example page 11
+* ### Advice callouts
+  * Designer notes
+    * Example page 2
+    * Colored for each chapter
 
-    ```html
-    <aside class="in-world-callout">
-      In the Darkest Times, before Eversink even had a history, a Calamity
-      befell the world. The Calamity swept through
-    </aside>
-    ```
+      ```html
+      <aside class="callout callout--designer-notes">
+        <h3 class="callout__header">Designer Note: Creating House Rules</h3>
+        One of the advantages of a long design process is that we have the
+      </aside>
+      ```
 
-* Designer Note callouts
-  * Example page 2
-  * Colored for each chapter
-  * `aside.designer-notes-callout`
+  * GM Advice
+    * Example page 8
 
-    ```html
-    <aside class="designer-notes-callout">
-      <h3 class="designer-notes-callout__header">Designer Note: Creating House Rules</h3>
-      In the Darkest Times, before Eversink even had a history, a Calamity
-      befell the world. The Calamity swept through
-    </aside>
-    ```
+      ```html
+      <aside class="callout callout--gm-advice">
+        <h3 class="callout__header">GM Advice: Jumping Around in Time</h3>
+        Classic sword & sorcery stories often skip between the hero as a young fledgling...
+      </aside>
+      ```
+
+  * Player Advice
+    * Example page 4
+
+      ```html
+      <aside class="callout callout--player-notes">
+        <h3 class="callout__header">Player Advice - “You Tell Me”</h3>
+        You have a responsibility alongside the GM to help create ...
+      </aside>
+      ```
 
 * Formula Callout
+  * Example page 65
 
     ```html
     <p class="formula">
@@ -49,59 +69,88 @@
     </p>
     ```
 
-  * Example page 65
-
-
-
-
-* Player Advice and GM Advice colors as well
-  * `aside.gm-advice`
-  * `aside.player-advice`
-  * Page 4 for example
-  * Player Advice seems to be a darker color of the chapter color
-  * GM Advice seems to be a consistent brown throughout
-
-
 ## Headers
 
-* Chapter Headers
+* ### Chapter Headers
   * Example page v
-  * `h1.chapter-header`
-* Section Headers
-  * Example page ii
-  * `h2.section-header`
-* Subsection Headers
-  * Example pg 8
-  * `h3.header-3`
-* Sub-sub-section Headers
-  * Example page 24
-  * `h4.header-4`
-* An alternate format on page 118 (looks to be the Colored Italic text font in the light chapter color and larger font size)
-  * `h5.header-5`
 
-* Bullet point symbols
-  * `ul.bullet-list`
+    ```html
+    <h1 class="header header--chapter">
+    ```
+
+* ### Section Headers
+  * Example page ii
+
+    ```html
+    <h2 class="header header--section">
+    ```
+
+* ### Subsection Headers
+  * Example pg 8
+
+    ```html
+    <h3 class="header header--subsection">
+    ```
+
+* ### Sub-sub-section Headers
+  * Example page 24
+
+    ```html
+    <h4 class="header header--4">
+    ```
+
+* An alternate format on page 118 (looks to be the Colored Italic text font in the light chapter color and larger font size)
+
+    ```html
+    <h5 class="header header--5">
+    ```
+
+## Misc
+
+* Bullet list
   * See page 5 for examples
   * Colored by chapter
 
-* Colored Italic Text
-  * `blockquote.example`
-  * Seems like it’s used for in text examples
-  * Example page 17
+    ```html
+    <ul class="bullet-list">
+      <li>
+        An intricately carved stone bridge...
+      </li>
+    ```
 
-* Paragraph labels
-  * Example on page 28 shows the same font used as like… paragraph labels?
-  * **This will**
-
+* Bullet list with labels
+  * Example Page 86
 
     ```html
-    <p>
-      <i class="p__label">Sample spend:<i>
+    <ul class="bullet-list">
+      <li>
+        <i class="bullet-list__label">Stage 1:</i>
+        You look different under Spirit Sight, mottled and sickly.
+      </li>
+    </ul>
+    ```
+
+* Colored Italic Text
+  * Seems like it’s used for in text examples
+  * Example page 17, 31
+
+    ```html
+    <blockquote class="example">
+      You want to play a young woman recruited by the Guild of Architects
+    </blockquote>
+    ```
+
+* Paragraph labels
+  * Example on page 28 shows the same font used as "Colored Italic Text" use as paragraph labels.
+
+    ```html
+    <p class="p">
+      <i class="p p__label">Sample spend:<i>
       Your ability to foretell the future can gain you benefits including the following:
     </p>
 
     <div class="indented">
-      <p>
+      <p class="p">
         <i class="p__label">Wealth:<i>
         You see the location of minor treasures, from coin-bags dropped in a
         sewer to lost and hidden art. Spend 1 point to foresee the location of
@@ -113,7 +162,7 @@
     </div>
 
     <div class="indented">
-      <p>
+      <p class="p"]>
         <i class="p__label">Stealth:<i>
         You gain a vision of exactly the right time to sneak unobserved. You...
       </p>
@@ -121,44 +170,42 @@
     ```
 
 
-* Table
+* Tables
+  * Example page 19, page 20
+  * Colored by chapter
 
     ```html
-    <div class="table">
-      <div class="table__header">
-        # of players
-      </div>
-      <div class="table__header">
-        Investigative build points
-      </div>
-      <div class="table__cell">
-        1
-      </div>
+    <div class="table table--2-column">
+      <div class="table__header"># of players</div>
+      <div class="table__header">Investigative build points</div>
+      <div class="table__cell">1</div>
+      <div class="table__cell">1</div>
+      <!-- etc -->
     </div>
     ```
 
-  * Example page 19, page 20
-  * Colored by chapter
-* Quote
-  * Example pg 31
-
     ```html
-    <blockquote class="example">
+    <div class="table table--4-column">
+      <div class="table__title">List of Investigative Abilities</div>
+      <div class="table__header">Ability Name</div>
+      <div class="table__header">Type</div>
+      <div class="table__header">Description</div>
+      <div class="table__header">Page Number</div>
+      <div class="table__cell">Charm</div>
+      <div class="table__cell">Social</div>
+      <div class="table__cell">People like you, or find you attractive</div>
+      <div class="table__cell">21</div>
+      <div class="table__cell">City’s Secrets</div>
+      <div class="table__cell">Profession/Thief</div>
+      <div class="table__cell">
+        You know the back streets and hidden truths of cities
+      </div>
+      <div class="table__cell">29</div>
+      <!-- etc -->
+    </div>
     ```
 
-    (This is the same as above)
 
-* Colored Text
-  * Example Page 86
-
-    ```html
-    <ul class="bullet-list">
-      <li>
-        <i class="bullet-list__label">Stage 1:</i>
-        You look different under Spirit Sight, mottled and sickly.
-      </li>
-    </ul>
-    ```
 
 
 * Item/Monster Headers
