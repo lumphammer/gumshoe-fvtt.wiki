@@ -7,6 +7,10 @@
   * Headers are just `h2` or `h3` as appropriate
   * Text may be italicized - this should just be wrapped in `<i>...</i>` tags.
 
+    ![Alt text](images/image.png)
+
+    ![Alt text](images/image-1.png)
+
     ```html
     <aside class="callout">
       In the Darkest Times, before Eversink even had a history, a Calamity
@@ -17,6 +21,8 @@
 * ### In-world text callout
   * Example: page ii
 
+    ![Alt text](images/image-2.png)
+
     ```html
     <aside class="callout callout--in-world">
       In the Darkest Times, before Eversink even had a history, a Calamity
@@ -26,6 +32,8 @@
 
 * ### Faction callout
   * Example pg 168
+
+    ![Alt text](images/image-3.png)
 
     ```html
     <aside class="callout callout--faction">
@@ -38,6 +46,8 @@
 * ### Plot Hook Callout
   * Example pg 245
 
+    ![Alt text](images/image-4.png)
+
     ```html
     <aside class="callout callout--plot-hook">
       <h3 class="callout__header">Designer Note: Creating House Rules</h3>
@@ -49,6 +59,8 @@
 
 * ### Scene Summary Callout
   * Example page 337
+
+    ![Alt text](images/image-5.png)
 
     ```html
       <div class="scene-summary">
@@ -66,6 +78,8 @@
     * Example page 2
     * Colored for each chapter
 
+      ![Alt text](images/image-6.png)
+
       ```html
       <aside class="callout callout--designer-notes">
         <h3 class="callout__header">Designer Note: Creating House Rules</h3>
@@ -75,6 +89,8 @@
 
   * GM Advice
     * Example page 8
+
+      ![Alt text](images/image-7.png)
 
       ```html
       <aside class="callout callout--gm-advice">
@@ -86,6 +102,8 @@
   * Player Advice
     * Example page 4
 
+      ![Alt text](images/image-8.png)
+
       ```html
       <aside class="callout callout--player-notes">
         <h3 class="callout__header">Player Advice - “You Tell Me”</h3>
@@ -95,6 +113,8 @@
 
 * Formula Callout
   * Example page 65
+
+    ![Alt text](images/image-9.png)
 
     ```html
     <p class="formula">
@@ -111,12 +131,16 @@
 * ### Chapter Headers
   * Example page v
 
+    ![Alt text](images/image-10.png)
+
     ```html
     <h1 class="header header--chapter">
     ```
 
 * ### Section Headers
   * Example page ii
+
+    ![Alt text](images/image-11.png)
 
     ```html
     <h2 class="header header--section">
@@ -125,6 +149,8 @@
 * ### Subsection Headers
   * Example pg 8
 
+    ![Alt text](images/image-12.png)
+
     ```html
     <h3 class="header header--subsection">
     ```
@@ -132,18 +158,27 @@
 * ### Sub-sub-section Headers
   * Example page 24
 
+    ![Alt text](images/image-13.png)
+
     ```html
     <h4 class="header header--4">
     ```
 
-* An alternate format on page 118 (looks to be the Colored Italic text font in the light chapter color and larger font size)
+* ### h5 (or, sub-sub-sub-section headers)
+  * Example page 118
+
+    ![Alt text](images/image-14.png)
 
     ```html
     <h5 class="header header--5">
     ```
 
 * Item/Monster Headers
+
+
   * Example pg 134 (might not be needed since these will likely be links to compendium items)
+
+    ![Alt text](images/image-15.png)
 
     ```html
     <h4 class="header header--item">Badge of Office</h4>
@@ -156,6 +191,8 @@
   * See page 5 for examples
   * Colored by chapter
 
+    ![Alt text](images/image-16.png)
+
     ```html
     <ul class="bullet-list">
       <li>
@@ -165,6 +202,8 @@
 
 * Bullet list with labels
   * Example Page 86
+
+    ![Alt text](images/image-17.png)
 
     ```html
     <ul class="bullet-list">
@@ -179,6 +218,8 @@
   * Seems like it’s used for in text examples
   * Example page 17, 31
 
+    ![Alt text](images/image-18.png)
+
     ```html
     <blockquote class="example">
       You want to play a young woman recruited by the Guild of Architects
@@ -187,6 +228,8 @@
 
 * Paragraph labels
   * Example on page 28 shows the same font used as "Colored Italic Text" use as paragraph labels.
+
+    ![Alt text](images/image-19.png)
 
     ```html
     <p class="p">
@@ -219,6 +262,9 @@
 * Example page 19, page 20
 * Colored by chapter
 * https://codepen.io/n3dst4/pen/dygdvvp
+* Without a title:
+
+  ![Alt text](images/image-20.png)
 
   ```html
   <div class="table table--2-column">
@@ -231,6 +277,8 @@
   ```
 
 * With a title:
+
+  ![Alt text](images/image-21.png)
 
   ```html
   <div class="table table--4-column">
