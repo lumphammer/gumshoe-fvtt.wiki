@@ -7,9 +7,9 @@
   * Headers are just `h2` or `h3` as appropriate
   * Text may be italicized - this should just be wrapped in `<i>...</i>` tags.
 
-    ![Alt text](images/image.png)
+    ![Alt text](images/callout.png)
 
-    ![Alt text](images/image-1.png)
+    ![Alt text](images/callout_2.png)
 
     ```html
     <aside class="callout">
@@ -21,7 +21,7 @@
 * ### In-world text callout
   * Example: page ii
 
-    ![Alt text](images/image-2.png)
+    ![Alt text](images/callout--in-world.png)
 
     ```html
     <aside class="callout callout--in-world">
@@ -33,7 +33,7 @@
 * ### Faction callout
   * Example pg 168
 
-    ![Alt text](images/image-3.png)
+    ![Alt text](images/callout--faction.png)
 
     ```html
     <aside class="callout callout--faction">
@@ -46,7 +46,7 @@
 * ### Plot Hook Callout
   * Example pg 245
 
-    ![Alt text](images/image-4.png)
+    ![Alt text](images/callout--plot-hook.png)
 
     ```html
     <aside class="callout callout--plot-hook">
@@ -60,7 +60,7 @@
 * ### Scene Summary Callout
   * Example page 337
 
-    ![Alt text](images/image-5.png)
+    ![Alt text](images/scene-summary.png)
 
     ```html
       <div class="scene-summary">
@@ -78,7 +78,7 @@
     * Example page 2
     * Colored for each chapter
 
-      ![Alt text](images/image-6.png)
+      ![Alt text](images/callout--designer-notes.png)
 
       ```html
       <aside class="callout callout--designer-notes">
@@ -90,7 +90,7 @@
   * GM Advice
     * Example page 8
 
-      ![Alt text](images/image-7.png)
+      ![Alt text](images/callout--gm-advice.md)
 
       ```html
       <aside class="callout callout--gm-advice">
@@ -102,7 +102,7 @@
   * Player Advice
     * Example page 4
 
-      ![Alt text](images/image-8.png)
+      ![Alt text](images/callout--player-notes.md))
 
       ```html
       <aside class="callout callout--player-notes">
@@ -114,7 +114,7 @@
 * Formula Callout
   * Example page 65
 
-    ![Alt text](images/image-9.png)
+    ![Alt text](images/formula.png)
 
     ```html
     <p class="formula">
@@ -131,7 +131,7 @@
 * ### Chapter Headers
   * Example page v
 
-    ![Alt text](images/image-10.png)
+    ![Alt text](images/header--chapter.png)
 
     ```html
     <h1 class="header header--chapter">
@@ -140,7 +140,7 @@
 * ### Section Headers
   * Example page ii
 
-    ![Alt text](images/image-11.png)
+    ![Alt text](images/header--section.png)
 
     ```html
     <h2 class="header header--section">
@@ -149,7 +149,7 @@
 * ### Subsection Headers
   * Example pg 8
 
-    ![Alt text](images/image-12.png)
+    ![Alt text](images/header--subsection.png)
 
     ```html
     <h3 class="header header--subsection">
@@ -158,7 +158,7 @@
 * ### Sub-sub-section Headers
   * Example page 24
 
-    ![Alt text](images/image-13.png)
+    ![Alt text](images/header--4.png)
 
     ```html
     <h4 class="header header--4">
@@ -167,7 +167,7 @@
 * ### h5 (or, sub-sub-sub-section headers)
   * Example page 118
 
-    ![Alt text](images/image-14.png)
+    ![Alt text](images/header--5.png)
 
     ```html
     <h5 class="header header--5">
@@ -178,7 +178,7 @@
 
   * Example pg 134 (might not be needed since these will likely be links to compendium items)
 
-    ![Alt text](images/image-15.png)
+    ![Alt text](images/header--item.png)
 
     ```html
     <h4 class="header header--item">Badge of Office</h4>
@@ -191,7 +191,7 @@
   * See page 5 for examples
   * Colored by chapter
 
-    ![Alt text](images/image-16.png)
+    ![Alt text](images/bullet-list.png)
 
     ```html
     <ul class="bullet-list">
@@ -203,7 +203,7 @@
 * Bullet list with labels
   * Example Page 86
 
-    ![Alt text](images/image-17.png)
+    ![Alt text](images/bullet-list__label.png)
 
     ```html
     <ul class="bullet-list">
@@ -218,7 +218,7 @@
   * Seems like it’s used for in text examples
   * Example page 17, 31
 
-    ![Alt text](images/image-18.png)
+    ![Alt text](images/example.png)
 
     ```html
     <blockquote class="example">
@@ -228,8 +228,32 @@
 
 * Paragraph labels
   * Example on page 28 shows the same font used as "Colored Italic Text" use as paragraph labels.
+  * https://codepen.io/n3dst4/pen/KKGQNxM
 
-    ![Alt text](images/image-19.png)
+    ![Alt text](images/dl.png)
+
+    ```html
+    <dl class="dl">
+      <div class="dl__item">
+        <dt class="dl_dt">Sample spend:</dt>
+        <dd class="dl_dd">
+          Your ability to foretell the future can gain you benefits including the following:
+          <dl class="dl">
+            <div class="dl__item">
+              <dt class="dl_dt">Wealth:</dt>
+              <dd class="dl_dd">
+                You see the location of minor treasures, from coin-bags dropped in a
+                sewer to lost and hidden art. Spend 1 point to foresee the location of
+                forgotten wealth worth.
+              </dd>
+            </div>
+          </dl>
+        </dd>
+      </div>
+
+
+      <div>
+    ```
 
     ```html
     <p class="p">
@@ -237,7 +261,6 @@
       Your ability to foretell the future can gain you benefits including the following:
     </p>
 
-    <div class="indented">
       <p class="p">
         <i class="p__label">Wealth:<i>
         You see the location of minor treasures, from coin-bags dropped in a
@@ -247,7 +270,6 @@
       <p>
         If you let it be known that you have the gift of prophecy, strangers may approach...
       <p>
-    </div>
 
     <div class="indented">
       <p class="p"]>
@@ -264,7 +286,7 @@
 * https://codepen.io/n3dst4/pen/dygdvvp
 * Without a title:
 
-  ![Alt text](images/image-20.png)
+  ![Alt text](images/table--2-column.png)
 
   ```html
   <div class="table table--2-column">
@@ -278,7 +300,7 @@
 
 * With a title:
 
-  ![Alt text](images/image-21.png)
+  ![Alt text](images/table--4-column.png)
 
   ```html
   <div class="table table--4-column">
