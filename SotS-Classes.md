@@ -90,7 +90,7 @@
   * GM Advice
     * Example page 8
 
-      ![Alt text](images/callout--gm-advice.md)
+      ![Alt text](images/callout--gm-advice.png)
 
       ```html
       <aside class="callout callout--gm-advice">
@@ -102,10 +102,10 @@
   * Player Advice
     * Example page 4
 
-      ![Alt text](images/callout--player-notes.md))
+      ![Alt text](images/callout--player-advice.png))
 
       ```html
-      <aside class="callout callout--player-notes">
+      <aside class="callout callout--player-advice">
         <h3 class="callout__header">Player Advice - “You Tell Me”</h3>
         You have a responsibility alongside the GM to help create ...
       </aside>
