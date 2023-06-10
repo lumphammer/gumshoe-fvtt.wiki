@@ -6,7 +6,7 @@ For the essential documentation, **[see the main README](https://gitlab.com/n3ds
 
 ## Other topics:
 
-* [How to help out with translations](Translations)
+* [How to help out with **Translations**](Translations)
 * [Adding new features from 3rd party code](Adding-new-content-from-third-party-code)
 * [Adding new themes from local data](Adding-new-themes-from-local-data)
 * [How equipment categories work](How-equipment-categories-work)
