@@ -8,7 +8,15 @@ The key parts are:
 
 ## Cards
 
-There's a new item type, "Card". Cards have "categories", which can be configured in the INVESTIGATOR settings
+There's a new item type, "Card". Cards have "categories", which can be configured in the INVESTIGATOR settings.
+
+When cards are enabled, PCs get an extra tab on the character sheet which shows the cards they have. There are various view options - I encourage you to play with them!
+
+Card categories have a "style key", which allows different categories to be styled differently in a theme. As of writing, only Mutant City Blues has specific nice styling for cards - the others fall back to a default appearance.
+
+Cards themselves have the following fields:
+
+
 
 ## Push pools
 
@@ -27,4 +35,7 @@ Once you have a push pool on your character, it will:
 
 ## QuickShock investigative abilities
 
-Investigative abilities can be marked as "QuickShock". 
+Investigative abilities can be marked as "QuickShock". When an investigative ability is marked as QuickShock:
+
+* The normal "spend" button is replaced with a "Push" button, which will spend a push from your push pool (see above.)
+* The normal "pool" and "rating" controls are replaced with a simple toggle.
