@@ -1,4 +1,4 @@
-GUMSHOE QuickShock is now supported in INVESTIGATOR.
+QuickShock GUMSHOE is supported in INVESTIGATOR.
 
 The key parts are:
 
@@ -8,9 +8,9 @@ The key parts are:
 
 ## Cards
 
-There's a new item type, "Card". Cards have "categories", which can be configured in the INVESTIGATOR settings.
+There's an item type, "Card". Cards have "categories", which can be configured in the INVESTIGATOR settings.
 
-When cards are enabled, PCs get an extra tab on the character sheet which shows the cards they have. There are various view options - I encourage you to play with them!
+When cards are enabled, PCs get an extra tab on the character sheet which shows the cards they have. There are various view options - I encourage you to play with them.
 
 Card categories have a "style key", which allows different categories to be styled differently in a theme. As of writing, only Mutant City Blues has specific nice styling for cards - the others fall back to a default appearance.
 
