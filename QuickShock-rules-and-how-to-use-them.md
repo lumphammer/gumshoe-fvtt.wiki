@@ -16,6 +16,39 @@ Card categories have a "style key", which allows different categories to be styl
 
 Cards themselves have the following fields:
 
+### Name
+
+The name of the card, e.g. "Betrayed By The Department"
+
+You can’t shake the feeling that Officer Mulrovey was
+abandoned by the department. They don’t care about
+mutants like you — they didn’t have his back, and they
+don’t have yours.
+Corruption, Rage
+-1 to Presence tests. -1 to Composure tests to avoid
+Stress cards tagged Corruption.
+Reactivates if any officer expresses prejudice or
+mistrust of mutants.
+Deactivate: by successfully using Cop Talk or
+Bureaucracy.
+Discard: at end of session, if inactive.
+
+
+### Supertitle
+
+This text will be in smaller text at the top of the card, alongside the category, the word "Inactive" if the card is inactive, "Continuity" if it's a continuity card.
+
+### Subtitle
+
+This is a good place for keyword type info, like **"Corruption, Rage"**
+
+### Category
+
+### Continuity
+
+### Description
+
+### Effects
 
 
 ## Push pools
