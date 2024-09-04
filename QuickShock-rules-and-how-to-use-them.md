@@ -20,20 +20,6 @@ Cards themselves have the following fields:
 
 The name of the card, e.g. "Betrayed By The Department"
 
-You can’t shake the feeling that Officer Mulrovey was
-abandoned by the department. They don’t care about
-mutants like you — they didn’t have his back, and they
-don’t have yours.
-Corruption, Rage
--1 to Presence tests. -1 to Composure tests to avoid
-Stress cards tagged Corruption.
-Reactivates if any officer expresses prejudice or
-mistrust of mutants.
-Deactivate: by successfully using Cop Talk or
-Bureaucracy.
-Discard: at end of session, if inactive.
-
-
 ### Supertitle
 
 This text will be in smaller text at the top of the card, alongside the category, the word "Inactive" if the card is inactive, "Continuity" if it's a continuity card.
@@ -44,16 +30,33 @@ This is a good place for keyword type info, like **"Corruption, Rage"**
 
 ### Category
 
+Pick a category from the ones configured.
+
 ### Continuity
+
+Enable this for cards which should be kept after a scenario ends.
 
 ### Description
 
+Flavour text, like: 
+
+> You can’t shake the feeling that Officer Mulrovey was abandoned by the department. They don’t care about mutants like you — they didn’t have his back, and they don’t have yours.
+
 ### Effects
+
+Mechanical effects can be documented here, such as:
+
+> -1 to Presence tests. -1 to Composure tests to avoid Stress cards tagged Corruption.
+> Reactivates if any officer expresses prejudice or mistrust of mutants.
+>
+> **Deactivate:** by successfully using Cop Talk or Bureaucracy.
+>
+> **Discard:** at end of session, if inactive.
 
 
 ## Push pools
 
-General abilities can now be marked as "push pools". You should only have one push pool on your character. Push pool abilities:
+General abilities can be marked as "push pools". You should only have one push pool on your character. Push pool abilities:
 
 * Should probably be called "Pushes" for sanity.
 * Should have a *rating* equal to the default amount of pushes (usually 2).
