@@ -14,6 +14,8 @@ When cards are enabled, PCs get an extra tab on the character sheet which shows 
 
 Card categories have a "style key", which allows different categories to be styled differently in a theme. As of writing, only Mutant City Blues has specific nice styling for cards - the others fall back to a default appearance.
 
+Card categories can also be defined as having a Goal or a Limit (for example in YKRPG, both Shock and Injury cards have a limit of 3 or 4 depending on the play mode. Once you receive that many cards in that category, your character is dead or out of play.)
+
 Cards themselves have the following fields:
 
 ### Name
@@ -28,9 +30,13 @@ This text will be in smaller text at the top of the card, alongside the category
 
 This is a good place for keyword type info, like **"Corruption, Rage"**
 
-### Category
+### Categories
 
-Pick a category from the ones configured.
+Cards can bne in multiple categories (for example, in YKRPG, many cards are both "Shock" and "Injury".) Enable the categories that apply to this card.
+
+Additionally, if the category has a limit or a goal, you can adjust how many cards this one is "worth" (for example, a bad Injury card may be worth 2 cards.)
+
+And finally, if the category has a limit, you can specify that a card is "nonlethal" in that category. The rules for this are explained fully in YKRPG, but essentially, nonlethal cards which you have recieved without getting regular cards after them can't bump you over the limit.
 
 ### Continuity
 
