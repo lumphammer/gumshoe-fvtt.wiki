@@ -139,3 +139,8 @@ Paste in this CSS:
 6. Try creating a character!
 
 ![image](https://github.com/user-attachments/assets/1f5555a8-66d0-40df-823f-27bf787e536f)
+
+7. Add cards!
+
+![image](https://github.com/user-attachments/assets/4f1f9700-b094-44ba-b016-5f9fd017f3c4)
+
