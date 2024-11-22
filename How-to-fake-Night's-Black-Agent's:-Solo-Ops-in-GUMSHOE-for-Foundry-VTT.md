@@ -1,5 +1,9 @@
 These are *hopefully* temporary instructions, until we can add proper 1-to-1 support! In the meantime, here's what I did for a recent short run of NBA_SO.
 
+Also, I know this looks like a lot of steps but it's mainly just screenshots! Please reach out on Discord if anything is unclear or doesn't work.
+
+Finally, I should explain that GUMSHOE 1-to-1 **Investigative** abilities work fine, because they are effectively the same as QuickShock abilities. However, **General** abilities take a bit of manual work because the rules for rolling are different. I found the best way was to set the "pool" to 2 for every ability, then knock it down to 1 when the ability is depleted. We did the rolls "by hand" by typing `/roll d6` in the chat sidebar. With only one player and 1 GM it's easy enough to do by hand.
+
 ## 1. Create ability compendium
 
 > ***Reach out to me on Discord and I may be able to help quite a lot with this step***
@@ -131,3 +135,7 @@ Paste in this CSS:
 	padding: 1em;	
 }
 ```
+
+6. Try creating a character!
+
+![image](https://github.com/user-attachments/assets/1f5555a8-66d0-40df-823f-27bf787e536f)
