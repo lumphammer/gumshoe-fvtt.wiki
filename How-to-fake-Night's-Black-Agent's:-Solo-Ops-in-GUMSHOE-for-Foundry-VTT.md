@@ -60,6 +60,8 @@ Paste in this CSS:
 	border-color: var(--accent);	
 	margin-top: 1em;
 	text-align: center;
+	position: relative;
+	
 	
 }
 
@@ -67,7 +69,7 @@ Paste in this CSS:
 	color: white;
 	background-color: var(--accent);
 	position: absolute;
-	top: 0.4em;
+	top: 0em;
 	left: 50%;
 	transform: translate(-50%, -50%);
 	padding: 0 1em;
@@ -78,6 +80,7 @@ Paste in this CSS:
 	font-family: "Big Shoulders Display", sans-serif;
 	font-weight: bold;
 	font-variant: all-small-caps;
+	margin: 0;
 }
 .investigator-card-display .subtitle {
 	font-variant: all-small-caps;
