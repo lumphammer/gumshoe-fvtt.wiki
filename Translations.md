@@ -4,7 +4,7 @@ First of all THANK YOU! I love seeing GUMSHOE being made accessible to more peop
 
 We are using Transifex, an online translation management tool.
 
-1. Head over to [the INVESTIGATOR project on Transifex](https://www.transifex.com/investigator-system/investigator-system/dashboard/) to get started.
+1. Head over to [the INVESTIGATOR project on Transifex](https://app.transifex.com/investigator-system/investigator-system) to get started.
 2. Click **"JOIN THIS PROJECT"**
 3. Sign up for an account (unless you happen to already have one.
 4. Once you're allowed in, head to **"Resources"** to see all the catalogs of translations you can help with. **"Core Strings"** is the main text for the actual GUMSHOE system, and most of the rest are the various packs.
